@@ -1,3 +1,5 @@
 [188. Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/)
 
 [948. Bag of Tokens](https://leetcode.com/problems/bag-of-tokens/)
+
+[1547. Minimum Cost to Cut a Stick](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/)
