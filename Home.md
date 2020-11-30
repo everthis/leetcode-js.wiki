@@ -3,3 +3,7 @@
 [948. Bag of Tokens](https://leetcode.com/problems/bag-of-tokens/)
 
 [1547. Minimum Cost to Cut a Stick](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/)
+
+# **DP:**
+
+[1671. Minimum Number of Removals to Make Mountain Array](https://leetcode.com/problems/minimum-number-of-removals-to-make-mountain-array/)
