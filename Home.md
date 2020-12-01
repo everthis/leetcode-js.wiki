@@ -10,3 +10,7 @@
 
 [1671. Minimum Number of Removals to Make Mountain Array](https://leetcode.com/problems/minimum-number-of-removals-to-make-mountain-array/)
 
+
+# **KMP:**
+
+[1668. Maximum Repeating Substring](https://leetcode.com/problems/maximum-repeating-substring/)
