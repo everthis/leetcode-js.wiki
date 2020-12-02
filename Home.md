@@ -14,3 +14,7 @@
 # **KMP:**
 
 [1668. Maximum Repeating Substring](https://leetcode.com/problems/maximum-repeating-substring/)
+
+# **stack:**
+
+[402. Remove K Digits](https://leetcode.com/problems/remove-k-digits/)
