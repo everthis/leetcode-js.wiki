@@ -18,3 +18,5 @@
 # **stack:**
 
 [402. Remove K Digits](https://leetcode.com/problems/remove-k-digits/)
+
+[1673. Find the Most Competitive Subsequence](https://leetcode.com/problems/find-the-most-competitive-subsequence/)
