@@ -20,3 +20,13 @@
 [402. Remove K Digits](https://leetcode.com/problems/remove-k-digits/)
 
 [1673. Find the Most Competitive Subsequence](https://leetcode.com/problems/find-the-most-competitive-subsequence/)
+
+
+# **PriorityQueue:**
+
+[632. Smallest Range Covering Elements from K Lists](https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/)
+
+
+
+
+
