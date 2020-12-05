@@ -26,6 +26,8 @@
 
 [632. Smallest Range Covering Elements from K Lists](https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/)
 
+[1675. Minimize Deviation in Array](https://leetcode.com/problems/minimize-deviation-in-array/)
+
 # **Recursion:**
 
 [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)
