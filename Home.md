@@ -60,4 +60,10 @@
 [1564. Put Boxes Into the Warehouse I](https://leetcode.com/problems/put-boxes-into-the-warehouse-i/)
 
 
+# **LIS(Longest increasing subsequence)**
+
+[1713. Minimum Operations to Make a Subsequence](https://leetcode.com/problems/minimum-operations-to-make-a-subsequence/)
+
+
+
 
