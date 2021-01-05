@@ -62,6 +62,8 @@
 
 # **LIS(Longest increasing subsequence)**
 
+[300. Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/)
+
 [1713. Minimum Operations to Make a Subsequence](https://leetcode.com/problems/minimum-operations-to-make-a-subsequence/)
 
 
