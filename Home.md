@@ -65,6 +65,8 @@
 
 [1564. Put Boxes Into the Warehouse I](https://leetcode.com/problems/put-boxes-into-the-warehouse-i/)
 
+[1717. Maximum Score From Removing Substrings](https://leetcode.com/problems/maximum-score-from-removing-substrings/)
+
 
 # **LIS(Longest increasing subsequence)**
 
