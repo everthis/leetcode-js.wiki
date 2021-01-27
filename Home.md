@@ -10,11 +10,14 @@
 
 [368. Largest Divisible Subset](https://leetcode.com/problems/largest-divisible-subset/)
 
+[1223. Dice Roll Simulation](https://leetcode.com/problems/dice-roll-simulation/)
+
 [1235. Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling/)
 
 [1326. Minimum Number of Taps to Open to Water a Garden](https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden/)
 
 [1671. Minimum Number of Removals to Make Mountain Array](https://leetcode.com/problems/minimum-number-of-removals-to-make-mountain-array/)
+
 
 
 # **KMP:**
