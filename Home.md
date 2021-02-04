@@ -22,6 +22,8 @@
 
 # **KMP:**
 
+[28. Implement strStr()](https://leetcode.com/problems/implement-strstr/)
+
 [1668. Maximum Repeating Substring](https://leetcode.com/problems/maximum-repeating-substring/)
 
 # **Stack:**
