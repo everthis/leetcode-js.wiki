@@ -10,6 +10,8 @@
 
 [368. Largest Divisible Subset](https://leetcode.com/problems/largest-divisible-subset/)
 
+[516. Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/)
+
 [1223. Dice Roll Simulation](https://leetcode.com/problems/dice-roll-simulation/)
 
 [1235. Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling/)
